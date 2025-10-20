@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(235, 18%, 26%);
+    font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: hsl(234, 29%, 20%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 56px;
+    font-weight: 700;
+    color: hsl(234, 29%, 20%);
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+p {
+    color: hsl(234, 29%, 20%);
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+/* Container Styles */
+.container {
+    display: flex;
+    align-items: center;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 32px;
+    padding: 24px;
+    max-width: 920px;
+    max-height: 700px;
+    width: 100%;
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.3);
+}
+
+.container img {
+    width: 400px;
+    max-height: 600px;
+    content: url('assets/images/illustration-sign-up-desktop.svg');
+}
+
+/* Card Styles */
+.card {
+    padding: 60px 64px 60px 40px;
+    flex: 1;
+}
+
+/* Custom List Styles */
+.custom-list {
+    list-style: none;
+    margin: 0 0 40px 0;
+    padding: 0;
+}
+
+.custom-list li {
+    color: hsl(234, 29%, 20%);
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-left: 36px;
+    position: relative;
+    line-height: 1.5;
+}
+
+.custom-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    background-image: url('assets/images/icon-list.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Form Styles */
+label {
+    display: block;
+    color: hsl(234, 29%, 20%);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+input[type="email"] {
+    width: 100%;
+    padding: 16px 24px;
+    border: 1px solid hsl(231, 7%, 60%);
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 24px;
+    transition: all 0.3s ease;
+}
+
+input[type="email"]:hover {
+    border-color: hsl(234, 29%, 20%);
+}
+
+input[type="email"]:focus {
+    outline: none;
+    border-color: hsl(234, 29%, 20%);
+}
+
+input::placeholder {
+    color: hsl(231, 7%, 60%);
+}
+
+button {
+    width: 100%;
+    background-color: hsl(234, 29%, 20%);
+    color: hsl(0, 0%, 100%);
+    border: none;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, hsl(4, 100%, 67%), hsl(346, 100%, 66%));
+    box-shadow: 0 16px 32px rgba(255, 97, 85, 0.5);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Success Card Styles */
+.success-card {
+   
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 32px;
+    padding: 64px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.3);
+}
+
+.success-card.active {
+    display: block;
+}
+
+.success-card img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 40px;
+}
+
+.success-card h1 {
+    font-size: 56px;
+    margin-bottom: 24px;
+    line-height: 1;
+}
+
+.success-card p {
+    margin-bottom: 40px;
+}
+
+.success-card span {
+    font-weight: 700;
+}
+
+/* Attribution */
+.attribution {
+    
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+}
+
+.attribution a {
+    color: hsl(4, 100%, 67%);
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column-reverse;
+        padding: 0;
+        border-radius: 0;
+        max-width: 100%;
+    }
+
+    .container img {
+        width: 100%;
+        border-radius: 0 0 16px 16px;
+    }
+
+    .card {
+        padding: 40px 24px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .success-card {
+        padding: 40px 24px;
+        border-radius: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .success-card h1 {
+        font-size: 40px;
+    }
+
+    .success-card button {
+        margin-top: auto;
+    }
+}
